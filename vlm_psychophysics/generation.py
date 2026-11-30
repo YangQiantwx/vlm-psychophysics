@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 
 # Raster and codec workers are parallelized by trial.
 for variable in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
@@ -32,8 +33,9 @@ def main(argv=None):
     if not re.fullmatch("[0-9a-f]{40}", args.revision):
         parser.error("--revision must be a full immutable Hugging Face commit SHA")
     try:
-        args.data_root = runner.data_directory(args.data_root)
-        runner.check_storage(args.out, minimum_free=1024**3, writable=True)
+        args.data_root = runner.data_directory(args.data_root, require_ssd=False)
+        if shutil.disk_usage(runner.existing_parent(args.out)).free < runner.GIB:
+            raise ValueError("Stimulus generation requires at least 1 GiB free on the output filesystem")
         for record in stimuli.generate(
             args.task,
             args.sample_id,

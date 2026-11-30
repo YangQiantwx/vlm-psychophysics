@@ -32,6 +32,8 @@ _ROOT_ENV = "VLM_PSYCHOPHYSICS_MODEL_ROOT"
 _CUDA_ENV = "VLM_PSYCHOPHYSICS_CUDA_HOME"
 _LOCK = Path("configs/runtime-lock.json")
 _PROJECT = Path(__file__).resolve().parents[1]
+_PACKAGE = Path(__file__).resolve().parent
+CONFIG_ROOT = _PACKAGE if (_PACKAGE / "configs/runtime-lock.json").is_file() else _PROJECT
 _GIB = 1024**3
 
 
@@ -42,7 +44,7 @@ def _read_json(path):
 
 def _lock(config):
     configured = Path(config.get("runtime_lock", _LOCK)).expanduser()
-    path = configured if configured.is_absolute() else _PROJECT / configured
+    path = config_path(configured)
     try:
         data = _read_json(path)
     except (OSError, ValueError) as exc:
@@ -52,6 +54,11 @@ def _lock(config):
     if data.get("schema") != "vlm-psychophysics-runtime-lock-v1":
         raise AssetError(f"Unsupported runtime lock: {path}")
     return data
+
+
+def config_path(path):
+    path = Path(path).expanduser()
+    return (CONFIG_ROOT if path.parts[:1] == ("configs",) else _PROJECT) / path
 
 
 def _keys(models):

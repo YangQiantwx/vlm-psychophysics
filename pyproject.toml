@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vlm-psychophysics"
-version = "0.2.0"
+version = "0.2.1"
 description = "Lossless visual psychophysics stimuli and finite four-model evaluation"
 requires-python = ">=3.11"
 dependencies = [
@@ -19,6 +19,8 @@ dependencies = [
 
 [project.optional-dependencies]
 download = ["huggingface-hub>=1.0", "hf-xet>=1.1"]
+figures = ["pandas", "pymupdf"]
+provider-sdk = ["openai", "requests"]
 inference = [
     "av @ https://files.pythonhosted.org/packages/77/43/96b35170bf2e64e00a41748c6400ff73232dc0fc62ded283679fb07c7fe0/av-17.1.0-cp311-abi3-manylinux_2_28_x86_64.whl#sha256=f9a65d1f48b818323fb411e80358f89d77dec340b01d27c6b2dfbb9cbf4b779f",
     "flashinfer-python @ https://files.pythonhosted.org/packages/b6/ad/da1fc7644b28ab82db922021955a0c85c8d6b3b1d6db224a13ef65cef85e/flashinfer_python-0.7.2.post1-py3-none-any.whl#sha256=bfdc18b9e1e4d8d0730fe4343dc0e284cd0c160086de80f99888bc4867922d49",
@@ -40,8 +42,17 @@ test = ["pytest>=8"]
 model-api = "vlm_psychophysics.api.cli:main"
 psychophysics = "vlm_psychophysics.cli:main"
 
-[tool.setuptools.packages.find]
-include = ["vlm_psychophysics*"]
+[tool.setuptools]
+packages = [
+    "vlm_psychophysics", "vlm_psychophysics.api", "vlm_psychophysics.configs",
+    "vlm_psychophysics.generators", "vlm_psychophysics.runtime", "vlm_psychophysics.runtime_compat",
+    "paper_core", "paper_core.molmo",
+]
+package-dir = {"vlm_psychophysics.configs" = "configs"}
+
+[tool.setuptools.package-data]
+"vlm_psychophysics.configs" = ["*.json"]
+paper_core = ["recipes.json", "matched-observers.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1522,6 +1522,7 @@ def main(argv=None):
         args.model = args.model or os.environ.get("NVIDIA_VIDEO_MODEL_ID")
     if args.workers is None:
         args.workers = 1 if args.preset else 2
+    args.model = args.model or os.environ.get("VLM_API_MODEL")
     auto_provider = None
     if args.provider is None:
         auto_provider = native_video_api.model_provider(args.model) if args.model else None
@@ -1531,7 +1532,6 @@ def main(argv=None):
         ):
             parser.error("Unknown model route. Set --provider explicitly for this model.")
         args.provider = auto_provider or PROVIDER
-    args.model = args.model or os.environ.get("VLM_API_MODEL")
     if args.preset and not args.model and args.command != "plan":
         parser.error("Set --model or NVIDIA_VIDEO_MODEL_ID to the exact served model ID.")
     args.download_metadata = bool(args.data_root and args.metadata_root is None)

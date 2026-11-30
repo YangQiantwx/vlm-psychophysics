@@ -15,13 +15,14 @@ hf download DrQY/vlm-psychophysics-subset --repo-type dataset \
   --include 'dataset-index.json' '*/metadata.jsonl' 'results/t*/results.csv.gz' 'subset/*.csv' --local-dir panel
 hf download DrQY/vlm-psychophysics --repo-type dataset \
   --revision 2e95900ba7d6c9c9b1220d834e34bf57d2681485 \
-  --include 'paper-core/*' --local-dir release
+  --include 'paper-core/*' --exclude 'paper-core/human-figure6.json' 'paper-core/observer-and-astra-summary.json' --local-dir release
 python -m paper_core.scores --base full --panel panel --study release/paper-core --out reproduced
 ```
 
-For `--figures`, retrieve the original Fig. 4 clip and install `pandas` and `pymupdf` alongside the regular project dependencies. The TeX Gyre fonts reproduce the plot typography when available.
+For `--figures`, install the plotting dependencies and retrieve the original Fig. 4 clip. The TeX Gyre fonts reproduce the plot typography when available.
 
 ```sh
+python -m pip install '.[figures]'
 hf download DrQY/vlm-psychophysics --repo-type dataset \
   --revision 29d6d2a70c5b1c0a5b3b33f027a2870add570c93 \
   'natural/t3/videos/T3_verticalLeft_tiltLeft_4deg_bg-na_041_obj-na_021_trial02.mp4' --local-dir full
@@ -37,14 +38,14 @@ python -m paper_core.scores --base full --panel panel --study release/paper-core
 | Table 1 | Counts the original video manifests by task and domain. Their `parameters` fields preserve the stimulus factors. |
 | Table 2 | Joins matched 1,480-clip and full predictions, then equally weights task and scene. |
 | Table 3 | Recomputes five-model clip-pooled accuracy and the sustained 75% signal criterion from the full predictions. |
-| Table 4 | Compares the same clips using per-trial model labels. For the four observers it uses aggregate counts on the 1,478 common clips. |
+| Table 4 | Compares model labels on 1,480 clips with four observers who each judged every clip (5,920 judgments). |
 | Fig. 1 | `--figures` calls `paper_core.figure1` with the original 25 verified source frames and their receipts, generating PDF and editable draw.io. |
 | Figs. 2, 3 and 5 | `--figures` recomputes the 60 fps orientation, brightening and coherence curves from full-set predictions. |
 | Fig. 4 | `--figures` reads the paired 120-clip axis control, recomputes the object-block bootstrap and decodes the 4° display examples. |
 | Fig. 6 | `--figures` plots the 134 aggregate signal-level cells and fixed-observer stimulus-block intervals. |
 | Fig. 7 | `--figures` rescans the four Qwen video conditions and rebuilds the stripe, group-motion and matching plots. |
 
-Human accuracy, uncertainty and timing are aggregate values. `human-figure6.json` contains no observer rows or per-trial human choices. The hosted API tables contain verified final label projections. Raw API response envelopes and request credentials are held in the original access-controlled records.
+Table 4 and Fig. 6 use the [matched-panel counts and intervals](matched-observers.json). Each signal level reports the number of clips, correct judgments pooled across four observers, and correct video answers for Astra and Qwen. The intervals resample stimuli with the observers held fixed. Aggregate response times cover the 5,912 judgments with continuous timing. The [November 17 code and data instructions](https://github.com/YangQiantwx/vlm-psychophysics/tree/8d739009c32753923920dbf8f478305fa0c8a092/paper_core) reproduce the original submission.
 
 ## Model and intervention inputs
 

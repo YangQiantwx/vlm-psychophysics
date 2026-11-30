@@ -71,6 +71,22 @@ def _args(root, **changes):
     return SimpleNamespace(**{**values, **changes})
 
 
+@pytest.mark.parametrize(('flags', 'provider', 'model'), [
+    ([], 'gemini', 'gemini-4-argon'),
+    (['--model', 'gpt-6-astra'], 'astra', 'gpt-6-astra'),
+    (['--provider', 'nvidia'], 'nvidia-internal', 'gemini-4-argon'),
+])
+def test_environment_model_routing(tmp_path, monkeypatch, capsys, flags, provider, model):
+    rows = _fixture(tmp_path, classic_extension='mp4')
+    monkeypatch.setenv('VLM_API_MODEL', 'gemini-4-argon')
+    monkeypatch.setattr(release, 'public_plan', lambda root, scopes, modality:
+                        [r for r in rows if r['scope'] in scopes and r['input'] == modality])
+    runner.main(['plan', '--task', 't2-classic', '--input', 'video',
+                 '--out', str(tmp_path / 'out'), *flags])
+    plan = json.loads(capsys.readouterr().out)
+    assert (plan['provider'], plan['requested_model']) == (provider, model)
+
+
 def test_gateway_post_contains_only_frozen_prompt_and_inline_media(tmp_path, monkeypatch):
     requests = []
 

@@ -173,7 +173,8 @@ def main():
     parser.add_argument('--study', type=Path, required=True)
     parser.add_argument('--base', type=Path, required=True)
     parser.add_argument('--id', required=True)
-    parser.add_argument('--out', type=Path, required=True)
+    parser.add_argument('--out', type=Path, required=True,
+                        help='Output video filename for t3-video; output directory for t3-static or t5-enlarged')
     parser.add_argument('--patches', type=Path)
     parser.add_argument('--original', type=Path)
     parser.add_argument('--reference', type=Path)
@@ -188,6 +189,9 @@ def main():
     else:
         row = read_json(args.study/'t3-axis-inputs.json')['inputs'][args.id]
         if args.mode == 't3-video':
+            if args.out.is_dir():
+                parser.error('t3-video --out requires a video filename, e.g. marked.mp4')
+            args.out.parent.mkdir(parents=True, exist_ok=True)
             replay_axis_video(args.base,row,args.out)
         else:
             if args.patches is None:

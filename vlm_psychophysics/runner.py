@@ -17,7 +17,7 @@ import subprocess
 import sys
 import time
 
-from . import data, results
+from . import assets, data, results
 
 
 PROJECT = Path(__file__).resolve().parent.parent
@@ -211,8 +211,7 @@ def allowed_gpus(selection, observed, capability):
 
 
 def runtime_lock_path(config):
-    path = Path(config["runtime_lock"]).expanduser()
-    return path if path.is_absolute() else PROJECT / path
+    return assets.config_path(config["runtime_lock"])
 
 
 def required_capability(config):
@@ -354,7 +353,7 @@ def record_error(ledger, job, error):
 
 
 def source_fingerprint():
-    names = {"run.py", "generate.py", "pyproject.toml"}
+    names = {"run.py", "generate.py", "pyproject.toml"} if assets.CONFIG_ROOT == PROJECT else set()
     names.update(
         path.relative_to(PROJECT).as_posix()
         for path in (PROJECT / "vlm_psychophysics").rglob("*.py")

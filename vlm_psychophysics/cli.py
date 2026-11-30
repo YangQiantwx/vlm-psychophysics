@@ -10,7 +10,7 @@ import subprocess
 import sys
 import zipfile
 
-from . import data, results, runner
+from . import assets, data, results, runner
 
 
 def parse_arguments(argv):
@@ -50,7 +50,7 @@ def parse_arguments(argv):
     )
     selector.add_argument("--sample-id", help=argparse.SUPPRESS)
     parser.add_argument(
-        "--config", type=Path, default=runner.PROJECT / "configs/models.json"
+        "--config", type=Path, default=assets.config_path("configs/models.json")
     )
     parser.add_argument(
         "--data-root", type=Path, help="Dataset directory. Local evaluation requires SSD storage."

@@ -11,7 +11,7 @@ import pandas as pd
 
 from .plot_style import (ACCURACY_COLORS, COLORS, INK, LABELS, MARKERS, MUTED,
                          WIDTH, axes_style, cvpr_font_families, percent_axis, plt)
-from .scores import factors, read_json, require, sha256, sustained75 as stable75
+from .scores import MATCHED_OBSERVERS, factors, read_json, require, sha256, sustained75 as stable75
 
 MODELS = ("cosmos", "nemo", "qwen", "gemma")
 SCENES = ("classic", "natural")
@@ -429,7 +429,8 @@ def render(args, curves, panel, predictions):
             fig.savefig(args.out/f"figure-{number}.pdf", metadata={"CreationDate":None})
             plt.close(fig)
     plot_axis(args.study, args.base, args.out / "figure-4.pdf")
-    plot_human(read_json(args.study / "human-figure6.json")["cells"], args.out / "figure-6.pdf")
+    with plt.rc_context():
+        plot_human(read_json(MATCHED_OBSERVERS)["cells"], args.out / "figure-6.pdf")
     arms = dict(zip(ARMS, ("off", "low", "png-off", "png-low"), strict=True))
     records = []
     for sid, row in panel.items():

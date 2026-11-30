@@ -1,0 +1,4207 @@
+{
+  "clips": 1480,
+  "observers": 4,
+  "replicates": 10000,
+  "seed": 20261116,
+  "interval_method": "Pointwise percentile bootstrap of intact stimulus blocks within scene and signal strata; T5 within scene and onset thirds, preserving single/dual pairs. Identical block weights for all series; four observers fixed. Intervals describe stimulus variation, not population uncertainty. Degenerate intervals remain zero-width.",
+  "model_configurations": {
+    "astra": "180 ordered PNGs; Low",
+    "qwen": "native 180-frame video; Off"
+  },
+  "cells": [
+    {
+      "task": "T1",
+      "domain": "classic",
+      "level": 0.5,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 22,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 12,
+        "interval95": [
+          0.5454545454545454,
+          0.5454545454545454
+        ],
+        "accuracy": 0.5454545454545454
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "classic",
+      "level": 1,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 22,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 12,
+        "interval95": [
+          0.5454545454545454,
+          0.5454545454545454
+        ],
+        "accuracy": 0.5454545454545454
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "classic",
+      "level": 2,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 22,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 15,
+        "interval95": [
+          0.6818181818181818,
+          0.6818181818181818
+        ],
+        "accuracy": 0.6818181818181818
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "classic",
+      "level": 4,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 22,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 11,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "classic",
+      "level": 8,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 22,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 11,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "classic",
+      "level": 16,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 22,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 9,
+        "interval95": [
+          0.4090909090909091,
+          0.4090909090909091
+        ],
+        "accuracy": 0.4090909090909091
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "classic",
+      "level": 32,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 11,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      },
+      "qwen": {
+        "correct": 11,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "classic",
+      "level": 64,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 11,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      },
+      "qwen": {
+        "correct": 15,
+        "interval95": [
+          0.6818181818181818,
+          0.6818181818181818
+        ],
+        "accuracy": 0.6818181818181818
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "natural",
+      "level": 0.5,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 17,
+        "interval95": [
+          0.7727272727272727,
+          0.7727272727272727
+        ],
+        "accuracy": 0.7727272727272727
+      },
+      "qwen": {
+        "correct": 9,
+        "interval95": [
+          0.4090909090909091,
+          0.4090909090909091
+        ],
+        "accuracy": 0.4090909090909091
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "natural",
+      "level": 1,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 15,
+        "interval95": [
+          0.6818181818181818,
+          0.6818181818181818
+        ],
+        "accuracy": 0.6818181818181818
+      },
+      "qwen": {
+        "correct": 9,
+        "interval95": [
+          0.4090909090909091,
+          0.4090909090909091
+        ],
+        "accuracy": 0.4090909090909091
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "natural",
+      "level": 2,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 18,
+        "interval95": [
+          0.8181818181818182,
+          0.8181818181818182
+        ],
+        "accuracy": 0.8181818181818182
+      },
+      "qwen": {
+        "correct": 11,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "natural",
+      "level": 4,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          0.7272727272727273,
+          0.7272727272727273
+        ],
+        "accuracy": 0.7272727272727273
+      },
+      "qwen": {
+        "correct": 10,
+        "interval95": [
+          0.45454545454545453,
+          0.45454545454545453
+        ],
+        "accuracy": 0.45454545454545453
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "natural",
+      "level": 8,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 18,
+        "interval95": [
+          0.8181818181818182,
+          0.8181818181818182
+        ],
+        "accuracy": 0.8181818181818182
+      },
+      "qwen": {
+        "correct": 12,
+        "interval95": [
+          0.5454545454545454,
+          0.5454545454545454
+        ],
+        "accuracy": 0.5454545454545454
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "natural",
+      "level": 16,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 13,
+        "interval95": [
+          0.5909090909090909,
+          0.5909090909090909
+        ],
+        "accuracy": 0.5909090909090909
+      },
+      "qwen": {
+        "correct": 11,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "natural",
+      "level": 32,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 12,
+        "interval95": [
+          0.5454545454545454,
+          0.5454545454545454
+        ],
+        "accuracy": 0.5454545454545454
+      },
+      "qwen": {
+        "correct": 11,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T1",
+      "domain": "natural",
+      "level": 64,
+      "clips": 22,
+      "stimulus_blocks": 11,
+      "human": {
+        "correct": 88,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 14,
+        "interval95": [
+          0.6363636363636364,
+          0.6363636363636364
+        ],
+        "accuracy": 0.6363636363636364
+      },
+      "qwen": {
+        "correct": 16,
+        "interval95": [
+          0.7272727272727273,
+          0.7272727272727273
+        ],
+        "accuracy": 0.7272727272727273
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.05,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 6,
+        "interval95": [
+          0.5,
+          1.0
+        ],
+        "accuracy": 0.75
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.06,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 29,
+        "interval95": [
+          0.875,
+          0.96875
+        ],
+        "accuracy": 0.90625
+      },
+      "astra": {
+        "correct": 5,
+        "interval95": [
+          0.5,
+          0.875
+        ],
+        "accuracy": 0.625
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.07,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 28,
+        "interval95": [
+          0.78125,
+          0.96875
+        ],
+        "accuracy": 0.875
+      },
+      "astra": {
+        "correct": 6,
+        "interval95": [
+          0.5,
+          1.0
+        ],
+        "accuracy": 0.75
+      },
+      "qwen": {
+        "correct": 6,
+        "interval95": [
+          0.5,
+          1.0
+        ],
+        "accuracy": 0.75
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.08,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 26,
+        "interval95": [
+          0.59375,
+          0.96875
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 6,
+        "interval95": [
+          0.25,
+          1.0
+        ],
+        "accuracy": 0.75
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.09,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 28,
+        "interval95": [
+          0.78125,
+          0.96875
+        ],
+        "accuracy": 0.875
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.1,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 6,
+        "interval95": [
+          0.5,
+          1.0
+        ],
+        "accuracy": 0.75
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.11,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 28,
+        "interval95": [
+          0.78125,
+          0.96875
+        ],
+        "accuracy": 0.875
+      },
+      "astra": {
+        "correct": 6,
+        "interval95": [
+          0.5,
+          1.0
+        ],
+        "accuracy": 0.75
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.12,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 26,
+        "interval95": [
+          0.75,
+          0.9375
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.13,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.14,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.8125,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.15,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.16,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.17,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 28,
+        "interval95": [
+          0.78125,
+          0.96875
+        ],
+        "accuracy": 0.875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.18,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 29,
+        "interval95": [
+          0.875,
+          0.96875
+        ],
+        "accuracy": 0.90625
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.19,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.2,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 29,
+        "interval95": [
+          0.8125,
+          1.0
+        ],
+        "accuracy": 0.90625
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.25,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.3,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.35,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "classic",
+      "level": 0.4,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.05,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.06,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.07,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.08,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.09,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 6,
+        "interval95": [
+          0.25,
+          1.0
+        ],
+        "accuracy": 0.75
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.1,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.11,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.12,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.13,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.14,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.15,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.16,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.17,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.18,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.19,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.2,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.25,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.3,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.35,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T2",
+      "domain": "natural",
+      "level": 0.4,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 0.5,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 23,
+        "interval95": [
+          0.625,
+          0.8125
+        ],
+        "accuracy": 0.71875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 0.6,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 26,
+        "interval95": [
+          0.6875,
+          0.9375
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 0.7,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 26,
+        "interval95": [
+          0.75,
+          0.875
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 5,
+        "interval95": [
+          0.5,
+          0.875
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 0.8,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 23,
+        "interval95": [
+          0.46875,
+          0.9375
+        ],
+        "accuracy": 0.71875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 0.9,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 27,
+        "interval95": [
+          0.75,
+          0.9375
+        ],
+        "accuracy": 0.84375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 6,
+        "interval95": [
+          0.5,
+          1.0
+        ],
+        "accuracy": 0.75
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 25,
+        "interval95": [
+          0.65625,
+          0.9375
+        ],
+        "accuracy": 0.78125
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.1,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 26,
+        "interval95": [
+          0.75,
+          0.875
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.2,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.3,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.4,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 28,
+        "interval95": [
+          0.875,
+          0.875
+        ],
+        "accuracy": 0.875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.5,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.6,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 29,
+        "interval95": [
+          0.875,
+          0.96875
+        ],
+        "accuracy": 0.90625
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.7,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.8,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 1.9,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 2,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 2.1,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 2.2,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 2.3,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 2.4,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 2.5,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 3,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 3.5,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 4,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 8,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 16,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 32,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 45,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "classic",
+      "level": 90,
+      "clips": 4,
+      "stimulus_blocks": 2,
+      "human": {
+        "correct": 15,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 4,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 0.5,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 17,
+        "interval95": [
+          0.25,
+          0.8125
+        ],
+        "accuracy": 0.53125
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 3,
+        "interval95": [
+          0.0,
+          0.75
+        ],
+        "accuracy": 0.375
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 0.6,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 15,
+        "interval95": [
+          0.375,
+          0.5625
+        ],
+        "accuracy": 0.46875
+      },
+      "astra": {
+        "correct": 4,
+        "interval95": [
+          0.0,
+          1.0
+        ],
+        "accuracy": 0.5
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.125,
+          0.875
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 0.7,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 18,
+        "interval95": [
+          0.34375,
+          0.71875
+        ],
+        "accuracy": 0.5625
+      },
+      "astra": {
+        "correct": 6,
+        "interval95": [
+          0.25,
+          1.0
+        ],
+        "accuracy": 0.75
+      },
+      "qwen": {
+        "correct": 5,
+        "interval95": [
+          0.5,
+          0.875
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 0.8,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 17,
+        "interval95": [
+          0.4375,
+          0.625
+        ],
+        "accuracy": 0.53125
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 6,
+        "interval95": [
+          0.5,
+          1.0
+        ],
+        "accuracy": 0.75
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 0.9,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 16,
+        "interval95": [
+          0.3125,
+          0.6875
+        ],
+        "accuracy": 0.5
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 3,
+        "interval95": [
+          0.125,
+          0.5
+        ],
+        "accuracy": 0.375
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.0,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 17,
+        "interval95": [
+          0.40625,
+          0.6875
+        ],
+        "accuracy": 0.53125
+      },
+      "astra": {
+        "correct": 3,
+        "interval95": [
+          0.0,
+          0.75
+        ],
+        "accuracy": 0.375
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.1,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 15,
+        "interval95": [
+          0.40625,
+          0.5
+        ],
+        "accuracy": 0.46875
+      },
+      "astra": {
+        "correct": 3,
+        "interval95": [
+          0.0,
+          0.75
+        ],
+        "accuracy": 0.375
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.125,
+          0.875
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.2,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 16,
+        "interval95": [
+          0.21875,
+          0.78125
+        ],
+        "accuracy": 0.5
+      },
+      "astra": {
+        "correct": 3,
+        "interval95": [
+          0.0,
+          0.75
+        ],
+        "accuracy": 0.375
+      },
+      "qwen": {
+        "correct": 3,
+        "interval95": [
+          0.125,
+          0.5
+        ],
+        "accuracy": 0.375
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.3,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 16,
+        "interval95": [
+          0.3125,
+          0.6875
+        ],
+        "accuracy": 0.5
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.4,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 21,
+        "interval95": [
+          0.46875,
+          0.75
+        ],
+        "accuracy": 0.65625
+      },
+      "astra": {
+        "correct": 6,
+        "interval95": [
+          0.25,
+          1.0
+        ],
+        "accuracy": 0.75
+      },
+      "qwen": {
+        "correct": 5,
+        "interval95": [
+          0.5,
+          0.875
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.5,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 17,
+        "interval95": [
+          0.375,
+          0.6875
+        ],
+        "accuracy": 0.53125
+      },
+      "astra": {
+        "correct": 5,
+        "interval95": [
+          0.25,
+          1.0
+        ],
+        "accuracy": 0.625
+      },
+      "qwen": {
+        "correct": 3,
+        "interval95": [
+          0.125,
+          0.5
+        ],
+        "accuracy": 0.375
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.6,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 17,
+        "interval95": [
+          0.3125,
+          0.75
+        ],
+        "accuracy": 0.53125
+      },
+      "astra": {
+        "correct": 5,
+        "interval95": [
+          0.25,
+          1.0
+        ],
+        "accuracy": 0.625
+      },
+      "qwen": {
+        "correct": 1,
+        "interval95": [
+          0.0,
+          0.375
+        ],
+        "accuracy": 0.125
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.7,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 14,
+        "interval95": [
+          0.21875,
+          0.59375
+        ],
+        "accuracy": 0.4375
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 5,
+        "interval95": [
+          0.5,
+          0.875
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.8,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 22,
+        "interval95": [
+          0.34375,
+          1.0
+        ],
+        "accuracy": 0.6875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 2,
+        "interval95": [
+          0.0,
+          0.5
+        ],
+        "accuracy": 0.25
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 1.9,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 20,
+        "interval95": [
+          0.375,
+          0.8125
+        ],
+        "accuracy": 0.625
+      },
+      "astra": {
+        "correct": 6,
+        "interval95": [
+          0.25,
+          1.0
+        ],
+        "accuracy": 0.75
+      },
+      "qwen": {
+        "correct": 3,
+        "interval95": [
+          0.125,
+          0.5
+        ],
+        "accuracy": 0.375
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 2.0,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 24,
+        "interval95": [
+          0.5625,
+          0.9375
+        ],
+        "accuracy": 0.75
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 5,
+        "interval95": [
+          0.5,
+          0.875
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 2.1,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 19,
+        "interval95": [
+          0.375,
+          0.8125
+        ],
+        "accuracy": 0.59375
+      },
+      "astra": {
+        "correct": 6,
+        "interval95": [
+          0.25,
+          1.0
+        ],
+        "accuracy": 0.75
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 2.2,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 22,
+        "interval95": [
+          0.5625,
+          0.8125
+        ],
+        "accuracy": 0.6875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.125,
+          0.875
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 2.3,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 26,
+        "interval95": [
+          0.53125,
+          1.0
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 2.4,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 27,
+        "interval95": [
+          0.78125,
+          0.875
+        ],
+        "accuracy": 0.84375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 2.5,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 26,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.125,
+          0.875
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 3.0,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 22,
+        "interval95": [
+          0.375,
+          0.9375
+        ],
+        "accuracy": 0.6875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 3.5,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 30,
+        "interval95": [
+          0.875,
+          1.0
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          0.125,
+          0.875
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 4.0,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 29,
+        "interval95": [
+          0.875,
+          0.96875
+        ],
+        "accuracy": 0.90625
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 2,
+        "interval95": [
+          0.0,
+          0.5
+        ],
+        "accuracy": 0.25
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 8.0,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 16.0,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 32.0,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 32,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 45.0,
+      "clips": 8,
+      "stimulus_blocks": 4,
+      "human": {
+        "correct": 31,
+        "interval95": [
+          0.90625,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 8,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 7,
+        "interval95": [
+          0.625,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T3",
+      "domain": "natural",
+      "level": 90.0,
+      "clips": 4,
+      "stimulus_blocks": 2,
+      "human": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 4,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 4,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "classic",
+      "level": 0.125,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 52,
+        "interval95": [
+          0.671875,
+          0.9375
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 10,
+        "interval95": [
+          0.375,
+          0.8125
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "classic",
+      "level": 0.25,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 63,
+        "interval95": [
+          0.953125,
+          1.0
+        ],
+        "accuracy": 0.984375
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 10,
+        "interval95": [
+          0.25,
+          0.875
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "classic",
+      "level": 0.375,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 62,
+        "interval95": [
+          0.921875,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 12,
+        "interval95": [
+          0.5625,
+          0.9375
+        ],
+        "accuracy": 0.75
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "classic",
+      "level": 0.5,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 13,
+        "interval95": [
+          0.5625,
+          1.0
+        ],
+        "accuracy": 0.8125
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "classic",
+      "level": 0.625,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 63,
+        "interval95": [
+          0.953125,
+          1.0
+        ],
+        "accuracy": 0.984375
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 11,
+        "interval95": [
+          0.4375,
+          0.9375
+        ],
+        "accuracy": 0.6875
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "classic",
+      "level": 0.75,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "classic",
+      "level": 0.875,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 14,
+        "interval95": [
+          0.6875,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "classic",
+      "level": 1.0,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 14,
+        "interval95": [
+          0.6875,
+          1.0
+        ],
+        "accuracy": 0.875
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "natural",
+      "level": 0.125,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 52,
+        "interval95": [
+          0.765625,
+          0.875
+        ],
+        "accuracy": 0.8125
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 8,
+        "interval95": [
+          0.25,
+          0.75
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "natural",
+      "level": 0.25,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 60,
+        "interval95": [
+          0.890625,
+          0.984375
+        ],
+        "accuracy": 0.9375
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 9,
+        "interval95": [
+          0.5,
+          0.6875
+        ],
+        "accuracy": 0.5625
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "natural",
+      "level": 0.375,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 62,
+        "interval95": [
+          0.921875,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 9,
+        "interval95": [
+          0.375,
+          0.75
+        ],
+        "accuracy": 0.5625
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "natural",
+      "level": 0.5,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 13,
+        "interval95": [
+          0.625,
+          0.9375
+        ],
+        "accuracy": 0.8125
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "natural",
+      "level": 0.625,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 10,
+        "interval95": [
+          0.5,
+          0.8125
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "natural",
+      "level": 0.75,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 10,
+        "interval95": [
+          0.5,
+          0.8125
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "natural",
+      "level": 0.875,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 10,
+        "interval95": [
+          0.5,
+          0.8125
+        ],
+        "accuracy": 0.625
+      }
+    },
+    {
+      "task": "T4",
+      "domain": "natural",
+      "level": 1.0,
+      "clips": 16,
+      "stimulus_blocks": 8,
+      "human": {
+        "correct": 64,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "astra": {
+        "correct": 16,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 9,
+        "interval95": [
+          0.5,
+          0.6875
+        ],
+        "accuracy": 0.5625
+      }
+    },
+    {
+      "task": "T5",
+      "domain": "classic",
+      "level": "single",
+      "clips": 24,
+      "stimulus_blocks": 12,
+      "human": {
+        "correct": 94,
+        "interval95": [
+          0.9583333333333334,
+          1.0
+        ],
+        "accuracy": 0.9791666666666666
+      },
+      "astra": {
+        "correct": 24,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 13,
+        "interval95": [
+          0.5,
+          0.625
+        ],
+        "accuracy": 0.5416666666666666
+      }
+    },
+    {
+      "task": "T5",
+      "domain": "classic",
+      "level": "dual",
+      "clips": 24,
+      "stimulus_blocks": 12,
+      "human": {
+        "correct": 93,
+        "interval95": [
+          0.9270833333333334,
+          1.0
+        ],
+        "accuracy": 0.96875
+      },
+      "astra": {
+        "correct": 24,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 12,
+        "interval95": [
+          0.5,
+          0.5
+        ],
+        "accuracy": 0.5
+      }
+    },
+    {
+      "task": "T5",
+      "domain": "natural",
+      "level": "single",
+      "clips": 24,
+      "stimulus_blocks": 12,
+      "human": {
+        "correct": 92,
+        "interval95": [
+          0.9166666666666666,
+          0.9895833333333334
+        ],
+        "accuracy": 0.9583333333333334
+      },
+      "astra": {
+        "correct": 24,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 20,
+        "interval95": [
+          0.7083333333333334,
+          0.9583333333333334
+        ],
+        "accuracy": 0.8333333333333334
+      }
+    },
+    {
+      "task": "T5",
+      "domain": "natural",
+      "level": "dual",
+      "clips": 24,
+      "stimulus_blocks": 12,
+      "human": {
+        "correct": 94,
+        "interval95": [
+          0.9583333333333334,
+          1.0
+        ],
+        "accuracy": 0.9791666666666666
+      },
+      "astra": {
+        "correct": 24,
+        "interval95": [
+          1.0,
+          1.0
+        ],
+        "accuracy": 1.0
+      },
+      "qwen": {
+        "correct": 15,
+        "interval95": [
+          0.5416666666666666,
+          0.75
+        ],
+        "accuracy": 0.625
+      }
+    }
+  ],
+  "response_timing": {
+    "definition": "First selection before the observed playback_end event, with no later selection of a different label before confirmation. Repeated clicks on the same label do not count as changes.",
+    "planned_responses": 5920,
+    "all": {
+      "n": 5912,
+      "early_unchanged": 5011,
+      "early_unchanged_correct": 4718,
+      "median_first_correct_unchanged_ms": 1490.0
+    },
+    "T1": {
+      "n": 1406,
+      "early_unchanged": 1377,
+      "early_unchanged_correct": 1377,
+      "median_first_correct_unchanged_ms": 822
+    },
+    "T2": {
+      "n": 1278,
+      "early_unchanged": 1121,
+      "early_unchanged_correct": 1084,
+      "median_first_correct_unchanged_ms": 2004.0
+    },
+    "T3": {
+      "n": 1823,
+      "early_unchanged": 1434,
+      "early_unchanged_correct": 1191,
+      "median_first_correct_unchanged_ms": 2143
+    },
+    "T4": {
+      "n": 1022,
+      "early_unchanged": 870,
+      "early_unchanged_correct": 863,
+      "median_first_correct_unchanged_ms": 1131
+    },
+    "T5": {
+      "n": 383,
+      "early_unchanged": 209,
+      "early_unchanged_correct": 203,
+      "median_first_correct_unchanged_ms": 2248
+    }
+  }
+}

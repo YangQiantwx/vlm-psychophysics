@@ -14,6 +14,7 @@ TASKS = ('T1', 'T2', 'T3', 'T4', 'T5')
 SCENES = ('classic', 'natural')
 MODELS = ('cosmos', 'nemo', 'qwen', 'gemma', 'glimmer')
 CHOICES = {task: {'YES', 'NO'} if task == 'T5' else {'LEFT', 'RIGHT'} for task in TASKS}
+MATCHED_OBSERVERS = Path(__file__).with_name('matched-observers.json')
 
 
 def read_json(path):
@@ -165,13 +166,44 @@ def panel_answers(release, videos, images):
     return answers, cells
 
 
+def observer_counts(panel, panel_predictions, subset_video):
+    human = read_json(MATCHED_OBSERVERS)
+    require(human['observers'] == 4 and human['clips'] == len(panel) == 1480, 'Matched observer panel')
+    expected = defaultdict(Counter)
+    for sid, row in panel.items():
+        level = factors(row)[0]
+        group = expected[row['task'], row['domain'], level]
+        group['clips'] += 1
+        group['astra'] += panel_predictions['astra', 'low', 'video', sid] == row['truth']
+        group['qwen'] += subset_video['qwen', sid] == row['truth']
+
+    totals = defaultdict(lambda: [0, 0])
+    for cell in human['cells']:
+        task = cell['task']
+        level = cell['level'] if task == 'T5' else Decimal(str(cell['level']))
+        key = task, cell['domain'], level
+        group = expected.pop(key, None)
+        require(group is not None and cell['clips'] == group['clips'], (key, 'signal-level denominator'))
+        for series in ('human', 'astra', 'qwen'):
+            n = cell['clips'] * (human['observers'] if series == 'human' else 1)
+            correct = cell[series]['correct']
+            require(type(correct) is int and 0 <= correct <= n and cell[series]['accuracy'] == correct / n,
+                    (key, series, 'signal-level accuracy'))
+            if series != 'human':
+                require(correct == group[series], (key, series, 'model answers differ'))
+        totals[task][0] += cell['clips'] * human['observers']
+        totals[task][1] += cell['human']['correct']
+    require(not expected, 'Missing observer signal levels')
+    return dict(totals) | {'pooled': add_counts(list(totals.values()))}
+
+
 def evaluate(base, panel, study):
     manifest = read_json(study / 'manifest.json')
     for path, item in manifest['files'].items():
         candidate = study / path
         if candidate.is_file():
             require(sha256(candidate) == item['sha256'], f'Changed release file {path}')
-        else:
+        elif path not in ('human-figure6.json', 'observer-and-astra-summary.json'):
             require(not item['required_for_tables'], f'Missing release table input {path}')
     v, s = dataset(base, manifest['base']['index_sha256'])
     p, ps = dataset(panel, manifest['panel']['index_sha256'])
@@ -221,13 +253,7 @@ def evaluate(base, panel, study):
     for m, arm in model_configs:
         tables['table4'][f'{m}:{arm}'] = {t:panel_cells[m,arm,'video',t][:2] for t in TASKS} | {
             'pooled':panel_cells[m,arm,'video','all'][:2]}
-    human = read_json(study / 'human-figure6.json')
-    require(human['clips']==1478 and human['observers']==4 and len(human['cells'])==134, 'Human aggregates')
-    observer_counts = defaultdict(lambda:[0,0])
-    for r in human['totals']:
-        observer_counts[r['task']][0] += r['clips'] * human['observers']
-        observer_counts[r['task']][1] += r['human_correct_sum']
-    tables['table4']['human'] = dict(observer_counts) | {'pooled':add_counts(list(observer_counts.values()))}
+    tables['table4']['human'] = observer_counts(p, panel_predictions, subset_video)
     tables['qwen_video_reasoning'] = {arm:{t:panel_cells['qwen',arm,'video',t] for t in (*TASKS,'all')}
                                      for arm in ('off','low','png-off','png-low')}
     tables['qwen_static_reasoning'] = {arm:{t:panel_cells['qwen',arm,'static',t] for t in (*TASKS,'all')}

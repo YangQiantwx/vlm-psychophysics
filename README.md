@@ -4,7 +4,7 @@ Five controlled visual judgments in Classic and Natural scenes. The dataset cont
 
 ## Reproduce the paper
 
-The [paper reproduction guide](paper_core/README.md) links the frozen 60 fps benchmark, matched video/image panel, model controls, figures and scoring code.
+Four observers each judged all 1,480 videos on the matched panel. Table 4 and Figure 6 use the same clips for the human and model comparisons. The panel contains 1,346 distinct static inputs. See the [paper reproduction guide](paper_core/README.md) for the frozen 60 fps data and commands.
 
 ## Download the dataset
 
@@ -35,7 +35,7 @@ This downloads the MP4 and its T5 reference PNG and verifies their SHA-256 hashe
 
 ## Model API quickstart
 
-API calls use the published prompt and media. The client fetches and verifies the selected inputs on demand. Set `--data-root ./dataset` to reuse local files and cache missing inputs there. Each run writes `results.csv`, `results.jsonl`, `summary.json`, `attempts.jsonl` and `return.zip` to its output directory.
+Set the hosted model with `--model` or `VLM_API_MODEL`. The command-line model takes precedence, and `--provider` selects an explicit route. API calls use the published prompt and media. The client fetches and verifies the selected inputs on demand. Set `--data-root ./dataset` to reuse local files and cache missing inputs there. Each run writes `results.csv`, `results.jsonl`, `summary.json`, `attempts.jsonl` and `return.zip` to its output directory.
 
 ### OpenAI GPT-6 Astra
 

@@ -20,6 +20,16 @@ LEFT, RIGHT, NO, YES = (4, 5, 6, 7)
 OPEN, CLOSE, EFFICIENT, LOW, NEWLINE, REASON = (10, 11, 12, 13, 14, 15)
 
 
+def test_matched_observer_aggregate():
+    panel = read_json(scores.MATCHED_OBSERVERS)
+    cells = panel['cells']
+    assert panel['observers'] == 4
+    assert sum(c['clips'] for c in cells) == panel['clips'] == 1480
+    assert len(cells) == len({(c['task'], c['domain'], c['level']) for c in cells}) == 134
+    assert sum(c['human']['correct'] for c in cells) == 5453
+    assert all('trial_ids' not in c and 'human_correct' not in c for c in cells)
+
+
 class Tokenizer:
     mapping = {LEFT:'LEFT', RIGHT:'RIGHT', NO:'NO', YES:'YES', OPEN:'<think>', CLOSE:'</think>',
                EFFICIENT:'{reasoning effort: efficient}', LOW:'Reasoning effort is set to low.', NEWLINE:'\n', REASON:'x'}
