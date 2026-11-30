@@ -45,7 +45,7 @@ python -m paper_core.scores --base full --panel panel --study release/paper-core
 | Fig. 6 | `--figures` plots the 134 aggregate signal-level cells and fixed-observer stimulus-block intervals. |
 | Fig. 7 | `--figures` rescans the four Qwen video conditions and rebuilds the stripe, group-motion and matching plots. |
 
-Table 4 and Fig. 6 use the [matched-panel counts and intervals](matched-observers.json). Each signal level reports the number of clips, correct judgments pooled across four observers, and correct video answers for Astra and Qwen. The intervals resample stimuli with the observers held fixed. Aggregate response times cover the 5,912 judgments with continuous timing. The [November 17 code and data instructions](https://github.com/YangQiantwx/vlm-psychophysics/tree/8d739009c32753923920dbf8f478305fa0c8a092/paper_core) reproduce the original submission.
+Table 4 and Fig. 6 use the [matched-panel counts and intervals](matched-observers.json). Each signal level reports the number of clips, correct judgments pooled across four observers, and correct video answers for Astra and Qwen. The intervals resample stimuli with the observers held fixed. Aggregate response times cover the 5,912 judgments with continuous timing.
 
 ## Model and intervention inputs
 
